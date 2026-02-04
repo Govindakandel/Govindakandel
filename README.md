@@ -66,9 +66,8 @@ I build APIs, train ML models, and enjoy learning new technologies every day.
 
 ## 🤝 Let’s Connect
 - 📧 Email: govindkandel09@gmail.com
-- 💼 LinkedIn: https://linkedin.com/in/your-profile
-- 🧠 Kaggle: https://kaggle.com/your-handle
-- 💬 Twitter: https://twitter.com/your-handle
+- 💼 LinkedIn: https://linkedin.com/in/govindakandel
+
 
 ---
 
